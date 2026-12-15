@@ -4,7 +4,7 @@ go 1.26.0
 
 require (
 	github.com/plexusone/omnivault v0.6.1
-	github.com/zalando/go-keyring v0.2.8
+	github.com/zalando/go-keyring v0.2.9
 )
 
 require (
